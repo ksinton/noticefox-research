@@ -15,3 +15,7 @@ their reasons, the legal positions, open items, and a map of every document here
 | `investor/` | Current deck (HTML, print to PDF), video brief, archived first deck |
 
 Confidential. Not legal advice. Keep any remote private.
+
+## Copyright
+
+Copyright (c) 2026 Notice Fox. All rights reserved. This is proprietary work, not open source; see [LICENSE](LICENSE).

@@ -1,4 +1,93 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="PropertiesComponent">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b2eabdb1-5c8b-48c5-a8af-50efe918ad84" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 2,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NkhaEUytf4oaETsxR0c0RJWlQh" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "/Users/kimsinton/src/noticefox-research",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "GitStage.ChangesTree.GroupingKeys": [
+      "directory",
+      "module",
+      "repository"
+    ]
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-WS-261.23567.141" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b2eabdb1-5c8b-48c5-a8af-50efe918ad84" name="Changes" comment="" />
+      <created>1797797033872</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797797033872</updated>
+      <workItem from="1797797034874" duration="1774000" />
+    </task>
+    <task id="LOCAL-00001" summary="Deck: rebrand to forest green + copper with the vector logo&#10;&#10;Brings the investor deck in line with the final logo and with the&#10;code's decision to ship unwatermarked previews.&#10;&#10;Brand&#10;- Palette: navy + fox orange becomes forest green #0F4633 + copper&#10;  #c8692c, with matching tints, dark-slide gradients and shadows&#10;- Cover: light slide with the full vector logo (line-art fox +&#10;  wordmark) in place of the typeset &quot;Notice Fox&quot; and faint fox mark&#10;- Headlines and closing slide in Playfair Display to echo the wordmark&#10;- Corner &quot;fox ear&quot; triangle replaced by a small fox mark on each light&#10;  slide; nav bar uses the new fox and a serif brand name&#10;&#10;Content&#10;- &quot;Watermarked letter&quot; becomes &quot;Full letter preview + sample evidence&#10;  pack&quot;; &quot;Watermarked PDF previews&quot; becomes &quot;Full-size PDF previews&#10;  with download, before payment&quot;&#10;- Build-status footer now reads Dec 2026 (was Aug 31)&#10;&#10;Still open (CLAUDE.md): record the watermark decision in the business&#10;plan and the decision log.">
+      <option name="closed" value="true" />
+      <created>1797799030266</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1797799030266</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Add hand-test guide; restore root package.json scripts&#10;&#10;- docs/TESTING.md: step-by-step manual tests for every built feature&#10;  (wizards, previews, mock checkout, free kit, Iowa confirmation gate,&#10;  refund on failure, Vitest + Cypress), with expected results&#10;- package.json: restore workspace scripts (dev, migrate, test, build)&#10;  that an npm-init stub overwrote in 2677245&#10;- CLAUDE.md, STATUS.md: link the guide; note the package.json fix">
+      <option name="closed" value="true" />
+      <created>1797800249196</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1797800249196</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Deck: rebrand to forest green + copper with the vector logo&#10;&#10;Brings the investor deck in line with the final logo and with the&#10;code's decision to ship unwatermarked previews.&#10;&#10;Brand&#10;- Palette: navy + fox orange becomes forest green #0F4633 + copper&#10;  #c8692c, with matching tints, dark-slide gradients and shadows&#10;- Cover: light slide with the full vector logo (line-art fox +&#10;  wordmark) in place of the typeset &quot;Notice Fox&quot; and faint fox mark&#10;- Headlines and closing slide in Playfair Display to echo the wordmark&#10;- Corner &quot;fox ear&quot; triangle replaced by a small fox mark on each light&#10;  slide; nav bar uses the new fox and a serif brand name&#10;&#10;Content&#10;- &quot;Watermarked letter&quot; becomes &quot;Full letter preview + sample evidence&#10;  pack&quot;; &quot;Watermarked PDF previews&quot; becomes &quot;Full-size PDF previews&#10;  with download, before payment&quot;&#10;- Build-status footer now reads Dec 2026 (was Aug 31)&#10;&#10;Still open (CLAUDE.md): record the watermark decision in the business&#10;plan and the decision log." />
+    <MESSAGE value="Add hand-test guide; restore root package.json scripts&#10;&#10;- docs/TESTING.md: step-by-step manual tests for every built feature&#10;  (wizards, previews, mock checkout, free kit, Iowa confirmation gate,&#10;  refund on failure, Vitest + Cypress), with expected results&#10;- package.json: restore workspace scripts (dev, migrate, test, build)&#10;  that an npm-init stub overwrote in 2677245&#10;- CLAUDE.md, STATUS.md: link the guide; note the package.json fix" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add hand-test guide; restore root package.json scripts&#10;&#10;- docs/TESTING.md: step-by-step manual tests for every built feature&#10;  (wizards, previews, mock checkout, free kit, Iowa confirmation gate,&#10;  refund on failure, Vitest + Cypress), with expected results&#10;- package.json: restore workspace scripts (dev, migrate, test, build)&#10;  that an npm-init stub overwrote in 2677245&#10;- CLAUDE.md, STATUS.md: link the guide; note the package.json fix" />
+  </component>
 </project>

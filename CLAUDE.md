@@ -40,6 +40,7 @@ traction, raise a pre-seed.
 |---|---|---|
 | `strategy/business-plan-and-gtm.md` | **The main document.** Pitch (10s/30s/90s), moats, Lean Canvas, assumptions, pivot triggers, 90-day marketing plan. Appendix A landlord competitors · B adoption wall and three-channel ladder · C escalation ladder and credit-reporting position | `claude/business-plan-and-gtm.md` |
 | `strategy/mcp-idea-research.md` | Original scan of three MCP ideas, the durability rule, ranked idea list | `claude/mcp-idea-research.md` |
+| `strategy/cease-and-desist-evaluation.md` | Dec 2026 evaluation of expanding into cease and desist letters: six kinds ranked, state-law effects, pricing, guardrails. Kim decided Dec 20: launch all types together | not yet in project |
 | `strategy/fast-mvp-deep-dive.md` | Why the legal-notice idea won; unit economics; competitor scan | `claude/fast-mvp-deep-dive.md` |
 | `legal/landlord-notice-rules.md` | Pay-or-quit rules for 51 jurisdictions with statute cites. Source for migrations 003/004 in the code repo | `claude/landlord-notice-rules.md` |
 | `brand/domain-name-search.md` | ~400 names screened; how noticefox.com was picked | `claude/domain-name-search.md` |
@@ -135,6 +136,7 @@ against a current source before it goes in front of an investor.
    § 235-e(d), fully sendable), Iowa second notice (§ 648.3), friendly late-rent reminder,
    cure-or-quit, non-renewal.
 9. **Watch:** Virginia's 14-day period sunsets 7/1/2027; x402 / agent payments; PostalForm.
+10. **Cease and desist expansion** (`strategy/cease-and-desist-evaluation.md`, rev. 2 Dec 20 2026): one combined launch of debt-collector stop letter, statutory pre-suit notices (CA CLRA, MA 93A, TX DTPA) and personal harassment letters with a free protective-order kit; IP/defamation/non-compete to attorney tier only. Needs two new state tables and attorney review before launch. Counsel should also check the ladder's AG/BBB complaint rung against state extortion law.
 
 ## How to work in this folder
 
@@ -167,3 +169,4 @@ well. Keep this file under about 200 lines.
 - 2026-08-30 Landlord research extended to 51 jurisdictions; unreviewed rows flagged; prepare-only states get a free kit; multi-step states get paid full service; confirmation before any final notice.
 - 2026-08-31 Final logo traced to vector (green fox, Playfair Display).
 - 2026-12-09 Research separated from the code repo into this folder.
+- 2026-12-20 Cease and desist expansion: all self-serve types launch together, harassment letters added with a protective-order path, UPL handled by warnings plus a required no-legal-advice checkbox (design rule that the user picks the letter type stays).
